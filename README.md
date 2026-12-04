@@ -24,7 +24,7 @@ A collection of end-to-end Business Intelligence dashboards built in **Power BI 
 
 ---
 
-## Global CO2 Emissions, Energy, GDP & Population Analysis (Tableau)
+## 3. Global CO2 Emissions, Energy, GDP & Population Analysis (Tableau)
 * **Tools:** Tableau Public / Desktop, Multi-Source Data Modeling, Geospatial Mapping
 * **Overview:** Integrated four separate Excel datasets—**CO2 Emissions**, **Energy Consumption**, **GDP**, and **Total Population**—to analyze global carbon emissions alongside economic and demographic indicators.
 * **Data Modeling & Preparation:**
